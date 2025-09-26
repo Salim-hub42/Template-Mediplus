@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+   <title>Mediplus</title>
+</head>
+
+<body>
+   <header>
+      <div class="nav mobile-nav">
+         <div class="mobile-top-info">
+            <div class="mobile-contact">
+               <span><i class="fas fa-phone"></i> +880 1234 56789</span>
+               <span><i class="fas fa-envelope"></i> email@domain.com</span>
+            </div>
+         </div>
+         <div class="mobile-main-nav">
+            <div class="mobile-logo">
+               <img src="assets/images/logo.png" alt="Mediplus Logo">
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" title="Open Menu" aria-label="Open Menu">
+               <i class="fas fa-bars"></i>
+            </button>
+         </div>
+      </div>
+      
+      <div class="nav desktop-nav">
+         <div class="top-nav">
+            <nav>
+               <ul>
+                  <li><a href="#About">About</a></li>
+                  <li><a href="#doctors">Doctors</a></li>
+                  <li><a href="#Contact">Contact</a></li>
+                  <li><a href="#FAQ">FAQ</a></li>
+               </ul>
+            </nav>
+         </div>
+         <div class="tel-mail">
+            <img src="assets/images/icons/icon-phone.png" alt="Phone Icon">
+            <span>+123 456 7890</span>
+            <img src="assets/images/icons/icon-mail.png" alt="Email Icon">
+            <span>info@mediplus.com</span>
+         </div>
+      </div>
+      <div class="down-nav">
+         <div class="sous-nav">
+            <img src="assets/images/logo.png" alt="Mediplus Logo">
+         </div>
+         <div class="liens">
+            <nav>
+               <ul>
+                  <li><a href="#Home">Home</a></li>
+                  <li><a href="#doctors">Doctors</a></li>
+                  <li><a href="#services">Services</a></li>
+                  <li><a href="#page">page</a></li>
+                  <li><a href="#blog">blog</a></li>
+                  <li><a href="#contact us">contact us</a></li>
+               </ul>
+            </nav>
+         </div>
+         <button class="book-button">book an Appointment</button>
+      </div>
+
+      <!-- Menu Mobile Overlay -->
+      <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+         <div class="mobile-menu-content">
+            <div class="mobile-menu-header">
+               <img src="assets/images/logo.png" alt="Mediplus Logo">
+               <button class="mobile-menu-close" id="mobileMenuClose" title="Close Menu" aria-label="Close Menu">
+                  <i class="fas fa-times"></i>
+               </button>
+            </div>
+            <nav class="mobile-menu-nav">
+               <ul>
+                  <li><a href="#About">About</a></li>
+                  <li><a href="#doctors">Doctors</a></li>
+                  <li><a href="#Contact">Contact</a></li>
+                  <li><a href="#FAQ">FAQ</a></li>
+                  <li><a href="#Home">Home</a></li>
+                  <li><a href="#services">Services</a></li>
+                  <li><a href="#page">Page</a></li>
+                  <li><a href="#blog">Blog</a></li>
+                  <li><a href="#contact us">Contact Us</a></li>
+               </ul>
+            </nav>
+         </div>
+      </div>
+   </header>
+
+   <main>
+      <div class="hero-section">
+         <picture class="hero-banner">
+            <source media="(max-width: 568px)" srcset="assets/images/banner-mobile.png">
+            <source media="(min-width: 569px) and (max-width: 768px)" srcset="assets/images/banniere-tablette.png">
+            <img src="assets/images/banniere.png" alt="Hero Banner">
+         </picture>
+         <section>
+            <div class="box1">
+               <div class="card">
+                  <p>Lorem Amet</p>
+                  <h3>Emergency Cases</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae incidunt voluptatibus magni fugit
+                     illo
+                     saepe nesciunt officiis? Rem odio,
+                     temporibus doloremque eius quidem voluptatum nisi animi obcaecati nulla corporis!
+                     Ipsa!
+                  </p>
+                  <p>LEARN MORE -</p>
+               </div>
+               <div class="card">
+                  <p>Fursce Portitor</p>
+                  <h3>Doctors Timetable</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae incidunt voluptatibus magni fugit
+                     illo
+                     saepe nesciunt officiis? Rem odio,
+                     temporibus doloremque eius quidem voluptatum nisi animi obcaecati nulla corporis!
+                     Ipsa!
+                  </p>
+                  <p>LEARN MORE -</p>
+               </div>
+               <div class="card">
+                  <p>Donec Luctus</p>
+                  <h3>Opening Hours</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae incidunt voluptatibus magni fugit
+                     illo
+                     saepe nesciunt officiis? Rem odio,
+                     temporibus doloremque eius quidem voluptatum nisi animi obcaecati nulla corporis!
+                     Ipsa!
+                  </p>
+                  <p>LEARN MORE -</p>
+               </div>
+            </div>
+         </section>
+      </div>
+      <div class="txt1">
+         <div class="text">
+            <h2>we are always ready to help you &<br> your family</h2>
+         </div>
+         <div class="icon-graph"><img src="assets/images/icons/graph.png" alt="Graph Icon"></div>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea aspernatur possimus minima excepturi ,
+            deserunt dicta perferendis eius tempore ullam cum ut doloremqueblanditiis,<br>
+            explicabo architecto libero illum molestiae quam error?
+         </p>
+      </div>
+      <div class="txt2">
+         <div class="trois-icons">
+            <img src="assets\images\icons\trois-icons.png" alt="Three Icons">
+         </div>
+         <div class="trois">
+            <div>
+               <h2>Emergency help</h2>
+               <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere aspernatur
+               </p>
+            </div>
+            <div>
+               <h2>Enriched pharmacy</h2>
+               <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere aspernatur
+               </p>
+            </div>
+            <div>
+               <h2>Medical treatment</h2>
+               <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere aspernatur
+               </p>
+            </div>
+         </div>
+      </div>
+      <div class="txt2">
+         <img src="assets\images\quatre-icons.png" alt="Section Divider">
+      </div>
+      <div class="txt2">
+         <div class="text">
+            <h2>we offer different services to<br> improve your health</h2>
+         </div>
+         <div class="icon-graph"><img src="assets/images/icons/graph.png" alt="Graph Icon"></div>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea aspernatur possimus minima excepturi ,
+            deserunt dicta perferendis eius tempore ullam cum ut doloremqueblanditiis,<br>
+            explicabo architecto libero illum molestiae quam error?
+         </p>
+      </div>
+      <div class="txt3">
+         <div class="left">
+            <h2>Who We Are</h2>
+            <p class="desktop-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores placerat artoris
+               vel elit ipsum
+               nonummy.
+               Et quis nam ut lorem quis ipumus nemoriam adipisec.</p>
+            <p class="mobile-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores placerat antege vel
+               est labortis, a commodo magna rhoncus. In quis nisl non emet quam pharetra commodo.</p>
+            <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+
+            <ul class="features-list">
+               <li>Maecenas vitae luctus nibh.</li>
+               <li>Maecenas vitae luctus nibh.</li>
+               <li>Duis massa massa.</li>
+               <li>Duis massa massa.</li>
+               <li>Aliquam feugiat interdum.</li>
+               <li>Aliquam feugiat interdum.</li>
+            </ul>
+         </div>
+         <div class="right">
+            <div class="image-container">
+               <img src="assets\images\img-scanner.png" alt="Doctor Image">
+               <div class="play-button">▶</div>
+            </div>
+         </div>
+      </div>
+      <div class="txt2">
+         <img src="assets\images\img-scanner2.png" alt="Section Divider">
+      </div>
+      <div class="txt2">
+         <div class="text">
+            <h2>we maintain cleanliness rules<br> inside our hospital</h2>
+         </div>
+         <div class="icon-graph"><img src="assets/images/icons/graph.png" alt="Graph Icon"></div>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea aspernatur possimus minima excepturi ,
+            deserunt dicta perferendis eius tempore ullam cum ut doloremqueblanditiis,<br>
+            explicabo architecto libero illum molestiae quam error?
+         </p>
+      </div>
+      <div class="txt2">
+         <img src="assets\images\carrosel.png" alt="Section Divider">
+      </div>
+      <div class="txt2">
+         <div class="text">
+            <h2>we offer different services to<br> improve your health</h2>
+         </div>
+         <div class="icon-graph"><img src="assets/images/icons/graph.png" alt="Graph Icon"></div>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea aspernatur possimus minima excepturi ,
+            deserunt dicta perferendis eius tempore ullam cum ut doloremqueblanditiis,<br>
+            explicabo architecto libero illum molestiae quam error?
+         </p>
+      </div>
+      <section class="services-section">
+         <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+
+               <!-- Service 1 -->
+               <div class="service-card">
+                  <div class="service-icon">
+                     <img src="assets/images/icons/table.png" alt="General Treatment">
+                  </div>
+                  <div class="service-content">
+                     <h3>General Treatment</h3>
+                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec luctus dictum eros ut imperdiet.
+                     </p>
+                  </div>
+               </div>
+
+               <!-- Service 2 -->
+               <div class="service-card">
+                  <div class="service-icon">
+                     <img src="assets/images/icons/dent.png" alt="Teeth Whitening">
+                  </div>
+                  <div class="service-content">
+                     <h3>Teeth Whitening</h3>
+                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec luctus dictum eros ut imperdiet.
+                     </p>
+                  </div>
+               </div>
+
+               <!-- Service 3 -->
+               <div class="service-card">
+                  <div class="service-icon">
+                     <img src="assets/images/icons/coeur.png" alt="Heart Surgery">
+                  </div>
+                  <div class="service-content">
+                     <h3>Heart Surgery</h3>
+                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec luctus dictum eros ut imperdiet.
+                     </p>
+                  </div>
+               </div>
+
+               <!-- Service 4 -->
+               <div class="service-card">
+                  <div class="service-icon">
+                     <img src="assets/images/icons/oreille.png" alt="Ear Treatment">
+                  </div>
+                  <div class="service-content">
+                     <h3>Ear Treatment</h3>
+                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec luctus dictum eros ut imperdiet.
+                     </p>
+                  </div>
+               </div>
+
+               <!-- Service 5 -->
+               <div class="service-card">
+                  <div class="service-icon">
+                     <img src="assets/images/icons/oeil.png" alt="Vision Problems">
+                  </div>
+                  <div class="service-content">
+                     <h3>Vision Problems</h3>
+                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec luctus dictum eros ut imperdiet.
+                     </p>
+                  </div>
+               </div>
+
+               <!-- Service 6 -->
+               <div class="service-card">
+                  <div class="service-icon">
+                     <img src="assets/images/icons/blood.png" alt="Blood Transfusion">
+                  </div>
+                  <div class="service-content">
+                     <h3>Blood Transfusion</h3>
+                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec luctus dictum eros ut imperdiet.
+                     </p>
+                  </div>
+               </div>
+
+            </div>
+         </div>
+      </section>
+      <div class="txt2">
+         <div class="text">
+            <h2>we provide you the best treatment<br> in reasonable price</h2>
+         </div>
+         <div class="icon-graph"><img src="assets/images/icons/graph.png" alt="Graph Icon"></div>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea aspernatur possimus minima excepturi ,
+            deserunt dicta perferendis eius tempore ullam cum ut doloremqueblanditiis,<br>
+            explicabo architecto libero illum molestiae quam error?
+         </p>
+      </div>
+      <div class="price-cards">
+         <div class="price-card">
+            <div class="icon-cisseau">
+               <img src="assets\images\icons\ciseau.png" alt="Ciseaux Icon">
+            </div>
+            <h3>Plastic Surgery</h3>
+            <div class="price">
+               <span class="price-amount">$199</span>
+               <span class="price-period">/ Per Visit</span>
+            </div>
+            <ul class="features-list-price">
+               <li class="included">Lorem Ipsum Dolor Sit</li>
+               <li class="included">Cubitur Sollicitudin Fentum</li>
+               <li class="excluded">Nullam Interdum Enim</li>
+               <li class="excluded">Donec Ultricies Metus</li>
+               <li class="excluded">Pellentesque Eget Nibh</li>
+            </ul>
+            <button class="book-now-btn">Book Now</button>
+         </div>
+         <div class="price-card">
+            <div class="icon-cisseau">
+               <img src="assets\images\icons\ciseau.png" alt="Ciseaux Icon">
+            </div>
+            <h3>teeth whitening</h3>
+            <div class="price">
+               <span class="price-amount">$299</span>
+               <span class="price-period">/ Per Visit</span>
+            </div>
+            <ul class="features-list-price">
+               <li class="included">Lorem Ipsum Dolor Sit</li>
+               <li class="included">Cubitur Sollicitudin Fentum</li>
+               <li class="excluded">Nullam Interdum Enim</li>
+               <li class="excluded">Donec Ultricies Metus</li>
+               <li class="excluded">Pellentesque Eget Nibh</li>
+            </ul>
+            <button class="book-now-btn">Book Now</button>
+         </div>
+         <div class="price-card">
+            <div class="icon-cisseau">
+               <img src="assets\images\icons\ciseau.png" alt="Ciseaux Icon">
+            </div>
+            <h3>Heart Surgery</h3>
+            <div class="price">
+               <span class="price-amount">$399</span>
+               <span class="price-period">/ Per Visit</span>
+            </div>
+            <ul class="features-list-price">
+               <li class="included">Lorem Ipsum Dolor Sit</li>
+               <li class="included">Cubitur Sollicitudin Fentum</li>
+               <li class="excluded">Nullam Interdum Enim</li>
+               <li class="excluded">Donec Ultricies Metus</li>
+               <li class="excluded">Pellentesque Eget Nibh</li>
+            </ul>
+            <button class="book-now-btn">Book Now</button>
+         </div>
+      </div>
+      <div class="txt2">
+         <div class="text">
+            <h2>we are Always ready to help you.<br>book an appointment</h2>
+         </div>
+         <div class="icon-graph"><img src="assets/images/icons/graph.png" alt="Graph Icon"></div>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea aspernatur possimus minima excepturi ,
+            deserunt dicta perferendis eius tempore ullam cum ut doloremqueblanditiis,<br>
+            explicabo architecto libero illum molestiae quam error?
+         </p>
+      </div>
+      <div class="form">
+         <div class="form-content">
+            <form action="#">
+               <div>
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" placeholder="Name" required>
+               </div>
+               <div>
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="Email" required>
+               </div>
+               <div>
+                  <label for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" placeholder="Phone" required>
+               </div>
+               <div>
+                  <label for="department">Department</label>
+                  <select id="department" name="department" required>
+                     <option value="">Department</option>
+                     <option value="cardiology">Cardiology</option>
+                     <option value="neurology">Neurology</option>
+                     <option value="orthopedics">Orthopedics</option>
+                     <option value="pediatrics">Pediatrics</option>
+                     <option value="surgery">Surgery</option>
+                  </select>
+               </div>
+               <div>
+                  <label for="doctors">Doctor</label>
+                  <select id="doctors" name="doctors" required>
+                     <option value="">Doctor</option>
+                     <option value="dr-smith">Dr. Smith</option>
+                     <option value="dr-johnson">Dr. Johnson</option>
+                     <option value="dr-williams">Dr. Williams</option>
+                     <option value="dr-brown">Dr. Brown</option>
+                  </select>
+               </div>
+               <div>
+                  <label for="date">Date</label>
+                  <input type="date" id="date" name="date" required>
+               </div>
+               <textarea id="message" name="message" rows="4" placeholder="Write Your Message Here..."></textarea>
+               <button type="submit" class="submit-btn">Book An Appointment</button>
+               <p class="form-note">( We will be confirm by an Text Message )</p>
+            </form>
+         </div>
+         <div class="form-image">
+            <img src="assets\images\img-med.png" alt="Medical Team">
+         </div>
+      </div>
+      <div class="newsletter">
+         <div class="newsletter-content">
+            <div class="newsletter-left">
+               <h2>Sign up for newsletter</h2>
+               <p>Cu qui soleat partiendo urbanitas. Eum aperiri indoctum eu, homero alterum.</p>
+            </div>
+            <div class="newsletter-right">
+               <form action="#">
+                  <input type="email" placeholder="Your email address" required>
+                  <button type="submit">Subscribe</button>
+               </form>
+            </div>
+         </div>
+      </div>
+      <div class="footer">
+
+      </div>
+   </main>
+
+   <footer class="footer">
+      <div class="footer-content">
+         <div class="footer-column">
+            <h3>About Us</h3>
+            <p>Lorem ipsum dolor sit am consectetur adipisicing elit do eiusmod tempor incididunt ut labore dolore
+               magna.</p>
+            <div class="social-links">
+               <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+               <a href="#" class="social-link" title="Google Plus"><i class="fab fa-google-plus-g"></i></a>
+               <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+               <a href="#" class="social-link" title="Vimeo"><i class="fab fa-vimeo-v"></i></a>
+               <a href="#" class="social-link" title="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+         </div>
+
+         <div class="footer-column">
+            <h3>Quick Links</h3>
+            <div class="footer-links">
+               <div class="links-column">
+                  <ul>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> Services</a></li>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> Our Cases</a></li>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> Other Links</a></li>
+                  </ul>
+               </div>
+               <div class="links-column">
+                  <ul>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> Consuling</a></li>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> Finance</a></li>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                     <li><a href="#"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+
+         <div class="footer-column">
+            <h3>Open Hours</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit do eiusmod tempor incididunt.</p>
+            <div class="opening-hours">
+               <div class="hours-row">
+                  <span>Monday - Friday</span>
+                  <span>8.00-20.00</span>
+               </div>
+               <div class="hours-row">
+                  <span>Saturday</span>
+                  <span>9.00-18.30</span>
+               </div>
+               <div class="hours-row">
+                  <span>Monday - Thursday</span>
+                  <span>9.00-15.00</span>
+               </div>
+            </div>
+         </div>
+
+         <div class="footer-column">
+            <h3>Newsletter</h3>
+            <p>subscribe to our newsletter to get allour news in your inbox.. Lorem ipsum dolor sit amet, consectetur
+               adipisicing elit,</p>
+            <div class="footer-newsletter">
+               <input type="email" placeholder="Email Address" required>
+               <button type="submit" title="Subscribe to newsletter"><i class="fas fa-paper-plane"></i></button>
+            </div>
+         </div>
+      </div>
+
+      <div class="footer-bottom">
+         <p>&copy; Copyright 2045 | All Rights Reserved by <a href="#">wpthemesgrid</a></p>
+      </div>
+   </footer>
+
+   <script>
+      // Navigation Mobile
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+      const mobileMenuClose = document.getElementById('mobileMenuClose');
+
+      // Ouvrir le menu
+      mobileMenuBtn.addEventListener('click', function() {
+         mobileMenuOverlay.classList.add('active');
+         document.body.style.overflow = 'hidden'; // Empêche le scroll
+      });
+
+      // Fermer le menu avec le bouton X
+      mobileMenuClose.addEventListener('click', function() {
+         mobileMenuOverlay.classList.remove('active');
+         document.body.style.overflow = 'auto'; // Remet le scroll
+      });
+
+      // Fermer le menu en cliquant sur l'overlay
+      mobileMenuOverlay.addEventListener('click', function(e) {
+         if (e.target === mobileMenuOverlay) {
+            mobileMenuOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+         }
+      });
+
+      // Fermer le menu lors du clic sur un lien
+      const mobileMenuLinks = document.querySelectorAll('.mobile-menu-nav a');
+      mobileMenuLinks.forEach(link => {
+         link.addEventListener('click', function() {
+            mobileMenuOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+         });
+      });
+   </script>
+
+</body>
+
+</html>
